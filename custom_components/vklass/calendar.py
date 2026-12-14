@@ -177,6 +177,7 @@ class VklassCalendarRuntime:
         if next_run <= now:
             next_run = next_run + timedelta(days=1)
 
+        @callback
         def _daily_callback(_: datetime) -> None:
             self.hass.async_create_task(self.async_refresh(long_range=True))
             self._schedule_daily_refresh()

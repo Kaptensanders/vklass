@@ -1,5 +1,5 @@
 DOMAIN = "vklass"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 HA_ENTITYNAME_AUTH = "Vklass Authentication"
 
